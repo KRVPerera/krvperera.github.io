@@ -1,0 +1,4 @@
+/* Site-specific additions and overrides. Loaded after the theme styles. */
+
+/* Goodreads icon: the glyph is in the bundled Font Awesome 5.0.6 font, but that version has no CSS class for it */
+.fa-goodreads-g:before { content: "\f3a9"; }
