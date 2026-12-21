@@ -1,0 +1,7 @@
+---
+layout: base.njk
+---
+{#- The page is assembled from src/_data/sections.yml. Edit content in src/_data/. -#}
+{% for section in sections %}
+{% include "sections/" + section.include + ".njk" %}
+{% endfor %}

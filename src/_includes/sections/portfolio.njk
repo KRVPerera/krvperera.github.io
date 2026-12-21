@@ -1,0 +1,57 @@
+<section id="{{ section.id }}" class="section portfolio-section">
+    <div class="container">
+        <div class="row justify-content-center m-60px-b md-m-30px-b">
+            <div class="col-12 col-md-10 col-lg-7">
+                <div class="section-title text-center">
+                    <h2 class="font-alt">{{ portfolio.title }}</h2>
+                    <p>{{ portfolio.subtitle }}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-filter m-30px-b">
+            <ul class="filter text-center">
+                <li class="active" data-filter="*">All</li>
+                {%- for filter in portfolio.filters %}
+                <li data-filter=".{{ filter.key }}">{{ filter.label }}</li>
+                {%- endfor %}
+            </ul>
+        </div>
+
+        <div class="portfolio-content">
+            <ul class="portfolio-cols portfolio-cols-3">
+                {%- for project in portfolio.projects %}
+                <li class="portfolio-item {{ project.categories | join(' ') }}">
+                    <div class="portfolio-col portfolio-hover-01">
+                        <div class="portfolio-img">
+                            <a href="{{ project.url }}">
+                                <div style="text-align: center">
+                                    <img src="{{ project.image }}" class="lazyload" title="{{ project.title }}" alt="{{ project.image_alt }}" />
+                                </div>
+                            </a>
+                            <div class="hover">
+                                <div class="action-btn">
+                                    <a class="lightbox-gallery theme-color" href="{{ project.image }}" title="{{ project.image_alt }}">
+                                        <i class="fas fa-expand"></i>
+                                    </a>
+                                    <a href="{{ project.url }}" class="theme-color">
+                                        <i class="fa fa-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-info">
+                            <h5>{{ project.title }}</h5>
+                            <span>{{ project.description | safe }}</span>
+                            {%- if project.badge %}
+                            <img src="{{ project.badge }}" alt="Deploy status" />
+                            {%- endif %}
+                        </div>
+                    </div>
+                </li>
+                {%- endfor %}
+            </ul>
+        </div>
+    </div>
+</section>

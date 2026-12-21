@@ -1,0 +1,20 @@
+<section id="{{ section.id }}" class="curve section p-0px-b">
+    <div class="container curve">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <div class="about-left">
+                    <h2>{{ site.about.heading }}</h2>
+                    <h3>I'm living in {{ site.about.location }}</h3>
+                    {%- for paragraph in site.about.paragraphs %}
+                    <p>{{ paragraph | safe }}</p>
+                    {%- endfor %}
+                    <a class="m-btn m-btn-theme" href="#contact">Contact me <i class="ti-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="my-image col-md-6 text-center sm-m-45px-t">
+                <img src="{{ site.about.photo }}" alt="Photo of {{ site.name }}" class="lazyload" />
+            </div>
+        </div>
+    </div>
+</section>

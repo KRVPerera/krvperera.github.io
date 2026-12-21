@@ -1,0 +1,28 @@
+<section id="{{ section.id }}" class="section p-0px-b contact-section">
+    <div class="container">
+        <div class="row justify-content-center m-60px-b md-m-40px-b">
+            <div class="col-12 col-md-10 col-lg-7">
+                <div class="section-title text-center">
+                    <h2 class="font-alt">Contact Me</h2>
+                    <div>
+                        <ul class="email">
+                            <li>{{ site.email }}</li>
+                        </ul>
+                    </div>
+                    {% set socialClass = "social-icons-bg" %}{% include "social-links.njk" %}
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-us-box">
+            <div class="row no-gutters">
+                <div class="col">
+                    <div class="contact-info-box">
+                        <h2>{{ site.contact.heading }}</h2>
+                        <p class="text-center">{{ site.contact.text }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

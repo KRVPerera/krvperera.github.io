@@ -1,0 +1,27 @@
+title: Blog Feed
+author_url: https://medium.com/@KRVPerera
+
+# Newest first. `date` is shown exactly as written.
+posts:
+  - title: Using Jinja to generate HTML pages
+    url: https://medium.com/@KRVPerera/using-jinja-to-generate-html-pages-3fb54cf8fbc8
+    date: August 4, 2020
+    image: static/img/blog/opm_list.webp
+    image_alt: html list
+    excerpt: Jinja is a modern and designer-friendly templating language for Python.
+
+  - title: Downloads Organizing with Automator
+    url: https://medium.com/@KRVPerera/downloads-organizing-with-automator-2a6b648e2ab1
+    date: Jul 15, 2020
+    image: static/img/blog/automator.webp
+    image_alt: macOS automator
+    excerpt: Inspired by a YouTuber I created a simple script to organize my downloads folder.
+
+  - title: Shoutout for Kalle Hallden!
+    url: https://medium.com/@KRVPerera/shoutout-for-kalle-hallden-f27a72fe9096
+    date: Jul 14, 2020
+    image: static/img/blog/download_organizer_code_snippet.webp
+    image_alt: Download Organizer code snippet
+    excerpt: >-
+      We always want to start our own projects to learn to program. This is a really
+      good idea if you want to learn…

@@ -1,0 +1,29 @@
+<header>
+    <nav class="navbar header-nav header-nav-white fixed-top navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">{{ site.brand }} <span class="theme-bg"></span></a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-toggle="collapse"
+                data-target="#navbarRyan"
+                aria-controls="navbarRyan"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarRyan">
+                <ul class="navbar-nav">
+                    {%- for section in sections %}
+                    <li><a class="nav-link{% if loop.first %} active{% endif %}" href="#{{ section.id }}">{{ section.label }}</a></li>
+                    {%- endfor %}
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>

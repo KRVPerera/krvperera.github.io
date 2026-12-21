@@ -1,0 +1,21 @@
+# Page sections, in display order. Each one is also a nav menu entry.
+# `include` is the template in src/_includes/sections/.
+# Reorder, remove or add a section here, without touching any HTML.
+- id: home-box
+  label: Home
+  include: hero
+- id: aboutus
+  label: About Me
+  include: about
+- id: portfolio
+  label: Portfolio
+  include: portfolio
+- id: skills
+  label: Skills
+  include: skills
+- id: blog
+  label: Blog
+  include: blog
+- id: contact
+  label: Contact
+  include: contact

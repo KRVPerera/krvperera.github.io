@@ -1,0 +1,11 @@
+# Social links, shown in the Contact section and the footer.
+# `icon` is a Font Awesome 5 class: https://fontawesome.com/v5/search?o=r&s=brands
+- name: Facebook
+  url: https://www.facebook.com/KRVPerera
+  icon: fab fa-facebook-f
+- name: LinkedIn
+  url: https://www.linkedin.com/in/krvperera/
+  icon: fab fa-linkedin-in
+- name: GitHub
+  url: https://github.com/KRVPerera
+  icon: fab fa-github

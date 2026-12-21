@@ -1,0 +1,7 @@
+<ul class="{{ socialClass }}">
+    {%- for link in social %}
+    <li>
+        <a href="{{ link.url }}" aria-label="{{ link.name }}"><i class="{{ link.icon }}"></i></a>
+    </li>
+    {%- endfor %}
+</ul>

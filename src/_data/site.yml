@@ -1,0 +1,39 @@
+# Global site info and profile. Edit freely.
+title: KRV
+brand: KRV
+name: Rukshan Perera
+nickname: KRV
+author: KRV Perera
+email: rukshan.viduranga (at) gmail.com
+copyright: © 2020 KRV. All Rights Reserved
+
+hero:
+  greeting: Hello, my name is
+  tagline: I am a programmer who breathe life into code. I can grasp new concepts very quickly.
+
+about:
+  heading: I'm Rukshan Perera
+  location: Vantaa, Finland
+  photo: static/img/450x600.webp
+  # Each entry is one paragraph. HTML is allowed.
+  paragraphs:
+    - >-
+      With over six years of software engineering experience, I have developed a passion
+      for working with hardware related technologies, such as embedded systems and IOT. I
+      have a strong background in C++, debugging and algorithms, and I enjoy solving
+      complex problems with innovative solutions.
+    - >-
+      As a former R&D engineer at X-EPIC and Synopsys, I contributed to the design,
+      implementation, and testing of EDA simulation solutions, low-power verification
+      tool. I also participated in code reviews, documentation, and internal
+      infrastructure development. I am currently pursuing my MSc in Computer Engineering
+      at the University of Oulu, where I aim to expand my knowledge and skills in the
+      field of computer science and engineering.
+    - I believe virtual world provides anyone with infinite freedom.
+    - >-
+      I am glad that I am an engineer who helps to enable that to others. Check out my
+      <a class="m-btn-link theme-after" href="#portfolio">Portfolio</a>
+
+contact:
+  heading: Breathe life into code.
+  text: There are people waiting to explore the world of virtual you create through your imagination.

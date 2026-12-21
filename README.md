@@ -1,37 +1,45 @@
-## Welcome to GitHub Pages
+# rukshan-perera.com
 
-You can use the [editor on GitHub](https://github.com/KRVPerera/krvperera.github.io/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+Personal site, built with [Eleventy](https://www.11ty.dev/) and deployed to GitHub Pages by
+GitHub Actions on every push to `master`.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## Everyday edits: change a YAML file
 
-### Markdown
+| To change…                                  | Edit                        |
+| ------------------------------------------- | --------------------------- |
+| Name, tagline, about text, location, email  | `src/_data/site.yml`        |
+| Portfolio projects and filter buttons       | `src/_data/portfolio.yml`   |
+| Blog cards                                  | `src/_data/blog.yml`        |
+| Social links (contact section and footer)   | `src/_data/social.yml`      |
+| Section order and nav menu                  | `src/_data/sections.yml`    |
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+Adding a project or post means copying an existing entry in the list and changing its fields.
+Put new images in `static/img/`.
 
-```markdown
-Syntax highlighted code block
+## Project layout
 
-# Header 1
-## Header 2
-### Header 3
-
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
+```
+src/
+  _data/            content (YAML)
+  _includes/
+    base.njk        page shell: <head>, CSS, scripts
+    header.njk      nav bar (generated from sections.yml)
+    footer.njk
+    social-links.njk
+    sections/       one template per page section
+  index.njk         assembles the sections listed in sections.yml
+static/             theme CSS/JS, plugins, images (copied as-is)
+games/              standalone mini games (copied as-is)
+public/             files served from the site root: favicons, manifest, CNAME
 ```
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+To add a new section, create `src/_includes/sections/<name>.njk` (use `section.id` as its id)
+and add an entry to `sections.yml`.
 
-### Jekyll Themes
+## Run locally
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/KRVPerera/krvperera.github.io/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+```sh
+npm install
+npm start        # http://localhost:8080, reloads on save
+npm run build    # outputs to _site/
+```
