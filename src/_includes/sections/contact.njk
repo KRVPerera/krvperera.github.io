@@ -6,7 +6,7 @@
                     <h2 class="font-alt">Contact Me</h2>
                     <div>
                         <ul class="email">
-                            <li>{{ site.email }}</li>
+                            <li>{{ profile.email }}</li>
                         </ul>
                     </div>
                     {% set socialClass = "social-icons-bg" %}{% include "social-links.njk" %}
@@ -18,8 +18,8 @@
             <div class="row no-gutters">
                 <div class="col">
                     <div class="contact-info-box">
-                        <h2>{{ site.contact.heading }}</h2>
-                        <p class="text-center">{{ site.contact.text }}</p>
+                        <h2>{{ profile.contact.heading }}</h2>
+                        <p class="text-center">{{ profile.contact.text }}</p>
                     </div>
                 </div>
             </div>

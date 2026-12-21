@@ -16,9 +16,9 @@ filters:
 #   badge:       optional status badge image URL
 projects:
   - title: App consuming TMDB API
-    url: http://krvmovies.krvperera.com/
+    url: https://hdmovieclub.netlify.app/
     image: static/img/portfolio/movies.webp
-    image_alt: krvmovies.krvperera.com screen shot
+    image_alt: HD Movie Club screenshot
     categories: [apps, website, React]
     description: >-
       Learning React : This is created by following tutorial :

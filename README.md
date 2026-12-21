@@ -18,7 +18,7 @@ Never edit `gh-pages` by hand: each deploy overwrites it. Commit your source cha
 
 | To change…                                  | Edit                        |
 | ------------------------------------------- | --------------------------- |
-| Name, tagline, about text, location, email  | `src/_data/site.yml`        |
+| Name, tagline, about text, location, email  | `src/_data/profile.yml`     |
 | Portfolio projects and filter buttons       | `src/_data/portfolio.yml`   |
 | Blog cards                                  | `src/_data/blog.yml`        |
 | Social links (contact section and footer)   | `src/_data/social.yml`      |
