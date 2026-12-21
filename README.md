@@ -1,7 +1,18 @@
 # rukshan-perera.com
 
-Personal site, built with [Eleventy](https://www.11ty.dev/) and deployed to GitHub Pages by
-GitHub Actions on every push to `master`.
+Personal site, built with [Eleventy](https://www.11ty.dev/) and served by GitHub Pages from
+the `gh-pages` branch.
+
+## Publish
+
+```sh
+npm run deploy   # builds the site and pushes _site/ to the gh-pages branch
+```
+
+Never edit `gh-pages` by hand: each deploy overwrites it. Commit your source changes to
+`master` as usual. Pushing to `master` alone does not update the live site.
+(`.github/workflows/deploy.yml` can automate this instead, once Pages Source is set to
+"GitHub Actions" and Actions can run on the account.)
 
 ## Everyday edits: change a YAML file
 
