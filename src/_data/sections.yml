@@ -10,9 +10,6 @@
 - id: portfolio
   label: Portfolio
   include: portfolio
-- id: skills
-  label: Skills
-  include: skills
 - id: blog
   label: Blog
   include: blog
